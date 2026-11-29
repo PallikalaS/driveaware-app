@@ -247,4 +247,4 @@ three AI models working together, and alerts that reach the driver in time even 
   (tuned and served in the `us` multi-region, where 3.5 Flash tuning is available).
 
 ## 5. Demo video
-_YouTube link (narrated live demo with accuracy discussion) is added here once uploaded._
+[Watch the DriveAware Demo](https://youtu.be/GsfDYu0Q9X8)
