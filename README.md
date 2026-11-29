@@ -77,7 +77,7 @@ is the app's debug read-out (FPS, EAR, PERCLOS, MAR, head pose, sunglasses check
 
 | Home | Calibration (10 s) | Monitoring |
 |---|---|---|
-| ![Home](docs/screenshots/home.jpg) | ![Calibration](docs/screenshots/calibration.jpg) | ![Monitoring](docs/screenshots/monitoring.jpg) |
+| ![Home](docs/screenshots/home.png) | ![Calibration](docs/screenshots/calibration.jpg) | ![Monitoring](docs/screenshots/monitoring.jpg) |
 | **Level 3 alert** (eyes closed > 1 s) | **Trip summary** | **Settings** |
 | ![Level 3 alert](docs/screenshots/alert_l3.jpg) | ![Trip summary](docs/screenshots/summary.jpg) | ![Settings](docs/screenshots/settings.jpg) |
 
