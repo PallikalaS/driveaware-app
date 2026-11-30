@@ -183,7 +183,7 @@ Screenshots are from a real phone; the camera view is blurred for privacy.
 |---|---|---|
 | ![Level 1 gaze](docs/screenshots/alert_l1_gaze.jpg) | ![Level 1 yawn](docs/screenshots/alert_l1_yawn.jpg) | ![Level 2](docs/screenshots/alert_l2.jpg) |
 | **Level 3: eyes closed > 1 s** | **Model A activity alert (phone / drinking)** | **Face not found** |
-| ![Level 3](docs/screenshots/alert_l3.jpg) | _screenshot from the v0.10 test runs_ | ![Face not found](docs/screenshots/face_not_found.jpg) |
+| ![Level 3](docs/screenshots/alert_l3.jpg) | ![Model A activity alert (phone / drinking)](docs/screenshots/activity_alert.png) | ![Face not found](docs/screenshots/face_not_found.jpg) |
 | **Sunglasses: eye tracking limited** | **Offline: local alerts only** | **Trip summary** |
 | ![Sunglasses](docs/screenshots/sunglasses.jpg) | ![Offline](docs/screenshots/offline.jpg) | ![Trip summary](docs/screenshots/summary.jpg) |
 | **Gemini trip note** | **Exported event log (CSV)** | |
