@@ -176,7 +176,7 @@ Screenshots are from a real phone; the camera view is blurred for privacy.
 |---|---|---|
 | ![Home](docs/screenshots/home.jpg) | ![Calibration](docs/screenshots/calibration.jpg) | ![Monitoring](docs/screenshots/monitoring.jpg) |
 | **Settings:** every threshold as a slider | **Test options:** ablation mode, debug overlay, force Model A | **v0.10 Home with ✓ Model A** |
-| ![Settings](docs/screenshots/settings.jpg) | ![Test options](docs/screenshots/test_options.jpg) | _screenshot from the v0.10 test runs_ |
+| ![Settings](docs/screenshots/settings.jpg) | ![Test options](docs/screenshots/test_options.jpg) | ![v0.10 Home with ✓ Model A](docs/screenshots/home.png) |
 
 ### 3.2 App results
 | Level 1: gaze away | Level 1: yawn | Level 2: voice + vibration |
