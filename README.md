@@ -189,6 +189,25 @@ Screenshots are from a real phone; the camera view is blurred for privacy.
 | **Gemini trip note** | **Exported event log (CSV)** | |
 | ![Gemini trip note](docs/screenshots/summary_gemini_note.jpg) | ![Event log](docs/screenshots/event_log_export.jpg) | |
 
+### 3.3 System Testing
+
+The system was evaluated using eight testing sessions under different lighting and mounting conditions. The following table shows 10 representative test cases and compares the expected results with the actual results.
+
+| # | Session | Condition | Test Case | Expected Result | Actual Result |
+|---|---|---|---|---|---|
+| 1 | S01 | Day, no sunglasses | Eye closure | Detect prolonged eye closure | Detected successfully |
+| 2 | S01 | Day, no sunglasses | Yawn | Detect yawn | Detected successfully |
+| 3 | S01 | Day, no sunglasses | Head nod | Detect head nod | Detected successfully |
+| 4 | S01 | Day, no sunglasses | Gaze away | Detect gaze away | Detected successfully |
+| 5 | S01 | Day, no sunglasses | Phone use | Detect phone use | Not detected; predictions switched between drinking, phone use, and face touch |
+| 6 | S02 | Day, clear | Eye closure | Detect prolonged eye closure | No eye-closure alert appeared |
+| 7 | S02 | Day, clear | Drinking | Detect drinking | Detected successfully |
+| 8 | S03 | Night, no sunglasses | Gaze away | Detect gaze away | Detected successfully |
+| 9 | S04 | Night, sunglasses | Gaze away | Detect gaze away | No gaze-away alert appeared |
+| 10 | S04 | Night, sunglasses | Face touch | Detect face touch | Not detected; predictions switched between phone use, drinking, and safe driving |
+
+These results show that some behaviors, such as yawning and gaze away, were detected successfully, while some activity classifications and eye-closure detections were inconsistent.
+
 ## 4. What we built, and known limitations
 
 ### 4.1 What works: every part of the proposal runs, end to end
