@@ -4,7 +4,7 @@ Android app that watches the driver through the front camera and warns about dro
 distraction. CS663 Computer Vision, Project 2 (group: Swathi, Mahitha, Bindu, Vanessa).
 Model development code: [`driveaware-models`](https://github.com/PallikalaS/driveaware-models).
 
-📄 Documentation Report PDF: _link after Canvas upload_ · 🎬 Demo video: [_YouTube link_](https://youtu.be/2Nm71HTnPnk)
+📄 Documentation Report PDF: [DriveAware_Final_Report.pdf](https://drive.google.com/file/d/11lC50F3jSYgndde9qEEgb4WQ2MeRPzrl/view?usp=sharing) · 🎬 Demo video: [YouTube](https://youtu.be/2Nm71HTnPnk)
 
 > **Note on screenshots:** the camera view in every screenshot in this README is **blurred on purpose** to protect
 > the privacy of the team member being tested. The app itself shows the camera view unblurred; the UI, alerts and
